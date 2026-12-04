@@ -1,29 +1,129 @@
-# 🙏🏾 Recherche Alternance
-Je suis actuellement à la recherche d'une alternance en Intelligence Artificielle débutant à partir de Septembre 2026 et qui dure 2-3 ans.
-Merci de m'envoyer un mail si vous êtes intéressés par mon profil : ahouss_s@etna-alternance.net .
+# 👋🏾 Sainth-Nathan AHOUSSI
 
-# 💫 About Me:
-🏫 I'm currently studying at ETNA for a Master’s Degree in Artificial Intelligence and Big Data <br>- 🏢 So, I'm actively looking for a apprenticeship for as soon as possible.<br>- 🧠 I am currently learning new IT languages for my personal and school projects. <br>- 📋 I'm open to freelancing projects; that's why I'm considering opening a Fiverr account. <br>- ❤️ I enjoy creating PowerPoint presentations about IT subject and I would love to continue doing so. <br>- 💭 In the future, I aspire to establish a company named Jayrus that will specialize in developing Entertainment (Games,Music,Movies) and IT technologies.
+### Data Analyst | Data & AI | Machine Learning
 
+🎓 Étudiant en **Master Intelligence Artificielle & Big Data à l'ETNA**, je développe mes compétences à travers des projets mêlant analyse de données, intelligence artificielle et développement logiciel.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Néïsan-Fey#0052.) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sainth-nathan-ahoussi/) [![LeetCode](https://img.shields.io/badge/LeetCode-000000?logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/sainth_ahoussi/) [![Squarespace](https://img.shields.io/badge/Squarespace-000000?logo=squarespace&logoColor=fff)](https://sainth-nathan.fr) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=fff)](https://www.kaggle.com/sainthnathanahoussi)
+🔎 **À la recherche d'une alternance de 2 ans en Data / Intelligence Artificielle, dès que possible.**
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=plastic&logo=csharp&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=plastic&logo=github&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=plastic&logo=.net&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=plastic&logo=anaconda&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=plastic&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=plastic&logo=mariadb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=plastic&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=plastic&logo=adobe&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=plastic&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=plastic&logo=babel&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=plastic&logo=firefox&logoColor=#FF7139) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=plastic&logo=Raspberry-Pi) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=plastic&logo=Trello&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=plastic&logo=Uber&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=plastic&logo=Airbnb&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=plastic&logo=notion&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=plastic&logo=krita&logoColor=EEF37B) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=plastic&logo=gimp&logoColor=FFFFFF) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=plastic&logo=inkscape&logoColor=080A13) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=sainth-nathan-ahoussi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=sainth-nathan-ahoussi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-'langs/?username=sainth-nathan-ahoussi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Mon objectif : exploiter la donnée pour produire des analyses pertinentes, construire des outils d'aide à la décision et développer des solutions intelligentes.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
+📩 **Contact :** ahouss_s@etna-alternance.net  
+🌐 **Portfolio :** [sainth-nathan.fr](https://sainth-nathan.fr/)  
+💼 **LinkedIn :** [sainth-nathan-ahoussi](https://www.linkedin.com/in/sainth-nathan-ahoussi/)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=sainth-nathan-ahoussi&icon=9&color=4)](https://visitcount.itsvg.in)
 
-  ## 💰 You can help me by Donating
-  [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/https://www.paypal.com/paypalme/AhoussiNathan?locale.x=fr_FR) 
+## 📊 Data & Business Intelligence
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Je m'intéresse particulièrement à l'ensemble du cycle de vie de la donnée, de sa collecte à son exploitation.
+
+- **Data Analysis :** exploration, analyse et interprétation de données.
+- **Data Preparation :** nettoyage, transformation et préparation des données avec Power Query.
+- **Data Modeling :** structuration des données, modélisation et gestion des relations.
+- **Business Intelligence :** création de KPI, mesures DAX et tableaux de bord interactifs avec Power BI.
+- **Data Visualization :** conception de visualisations pour faciliter la compréhension des résultats.
+- **Databases :** conception, interrogation et exploitation de bases de données SQL et NoSQL.
+
+### Technologies Data
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power%20Query-5E5E5E?style=flat-square&logo=microsoftpowerpoint&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-4479A1?style=flat-square&logo=microsoft&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![GraphDB](https://img.shields.io/badge/GraphDB-5C4EE5?style=flat-square&logo=databricks&logoColor=white)
+
+---
+
+## 🤖 Artificial Intelligence & Machine Learning
+
+Je développe également des projets autour de l'apprentissage automatique, du Deep Learning et des nouvelles applications de l'IA.
+
+- Machine Learning et Deep Learning.
+- Computer Vision et reconnaissance visuelle.
+- Développement et expérimentation autour des LLM.
+- Exploration des architectures d'agents IA.
+
+### Technologies IA
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+---
+
+## 💻 Développement & Ingénierie Informatique
+
+Ma formation en informatique m'a permis d'acquérir une vision généraliste du développement logiciel, des systèmes et des bases de données.
+
+| Domaine | Technologies |
+|---|---|
+| Langages | Python, SQL, JavaScript, Java, C, C++, C#, PHP |
+| Développement Web | React, Node.js, HTML, CSS |
+| Bases de données | MySQL, MariaDB, SQLite, SQL Server, MongoDB, GraphDB |
+| Outils & Environnements | Git, GitHub, Docker, Linux, Windows |
+| Conception | Figma, Canva, PowerPoint |
+
+---
+
+## 🚀 Featured Projects
+
+Quelques projets représentatifs de mes compétences et de ma progression.
+
+### 📈 Alternance Analytics | Power BI
+
+**Transformer des données de suivi de candidatures en outil d'aide à la décision.**
+
+- Préparation et transformation des données avec Power Query.
+- Modélisation des données et structuration des tables.
+- Création d'indicateurs et de mesures personnalisées avec DAX.
+- Conception d'un dashboard interactif pour analyser les candidatures, les entretiens et les tendances.
+
+**Stack :** Power BI, Power Query, DAX, Excel.
+
+🔗 [Voir le projet sur GitHub](https://github.com/sainth-nathan-ahoussi/alternance-analytics-powerbi)
+
+### 🌍 Web Sémantique | Exploration des églises UNESCO
+
+**Développement en binôme d'une application web exploitant des données sémantiques.**
+
+- Exploitation de données structurées au format RDF/Turtle.
+- Interrogation d'une base de connaissances avec SPARQL.
+- Connexion à Wikidata pour exploiter des données ouvertes.
+- Visualisation des résultats et statistiques avec Chart.js.
+
+**Stack :** React, JavaScript, GraphDB, RDF, SPARQL, Wikidata, Chart.js.
+
+🔗 [Voir le projet sur GitHub](https://github.com/sainth-nathan-ahoussi/Web_Semantique)
+
+### 👁️ Computer Vision | Reconnaissance de cartes de Bridge
+
+**Développement d'une solution de reconnaissance visuelle en temps réel à partir d'un flux vidéo.**
+
+- Utilisation d'un modèle de Deep Learning basé sur YOLOv8.
+- Détection et reconnaissance de cartes de bridge.
+- Exploitation des résultats pour alimenter le suivi d'une partie.
+
+**Technologies :** Python, YOLOv8, Computer Vision.
+
+🔗 [Découvrir mes projets GitHub](https://github.com/sainth-nathan-ahoussi)
+
+---
+
+## 🌐 Find me around the web
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sainth-nathan-ahoussi/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=firefox&logoColor=white)](https://sainth-nathan.fr/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sainth-nathan-ahoussi)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/sainthnathanahoussi)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sainth_ahoussi/)
+
+---
+
+💬 **Ouvert aux échanges, aux collaborations et aux opportunités en Data, Business Intelligence et Intelligence Artificielle.**

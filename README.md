@@ -112,7 +112,7 @@ Quelques projets représentatifs de mes compétences et de ma progression.
 
 **Technologies :** Python, YOLOv8, Computer Vision.
 
-🔗 [Découvrir mes projets GitHub](https://github.com/sainth-nathan-ahoussi)
+🔗 [Voir le projet sur GitHub](https://github.com/sainth-nathan-ahoussi/Bridge_IA)
 
 ---
 
